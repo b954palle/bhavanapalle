@@ -3,10 +3,10 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Palle Bhavana — Computer Science, IIT Bombay" },
-      { name: "description", content: "Personal site of Palle Bhavana, B.Tech Computer Science student at IIT Bombay. Projects in ML, systems, and theory." },
-      { property: "og:title", content: "Palle Bhavana — CSE, IIT Bombay" },
-      { property: "og:description", content: "Projects, teaching, and writing from Palle Bhavana, CSE @ IIT Bombay." },
+      { title: "Palle Bhavana — Software Engineer" },
+      { name: "description", content: "Personal site of Palle Bhavana, Software Engineer in Luxembourg and B.Tech Computer Science graduate from IIT Bombay." },
+      { property: "og:title", content: "Palle Bhavana — Software Engineer" },
+      { property: "og:description", content: "Projects, experience, and writing from Palle Bhavana, Software Engineer in Luxembourg." },
     ],
   }),
   component: Index,
@@ -14,6 +14,7 @@ export const Route = createFileRoute("/")({
 
 const nav = [
   { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
   { href: "#education", label: "Education" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
@@ -79,7 +80,7 @@ const skills = [
 ];
 
 const teaching = [
-  { role: "Teaching Assistant — Compilers", time: "Jan 2025 – Present", who: "CS 327M, IIT Bombay" },
+  { role: "Teaching Assistant — Compilers", time: "Jan 2025 – May 2025", who: "CS 327M, IIT Bombay" },
   { role: "Teaching Assistant — Computer Networks", time: "Aug 2024 – Dec 2024", who: "IIT Bombay" },
   { role: "Convener — Cybersecurity Club (CSec)", time: "May 2022 – Apr 2023", who: "IIT Bombay" },
 ];
@@ -105,22 +106,22 @@ function Index() {
       <main id="top" className="mx-auto max-w-5xl px-6">
         {/* HERO */}
         <section className="section-pad pt-20">
-          <p className="chip mb-6">B.Tech · Computer Science · IIT Bombay</p>
+          <p className="chip mb-6">Software Engineer · Luxembourg · IIT Bombay alum</p>
           <h1 className="text-5xl md:text-7xl font-serif font-semibold leading-[1.02]">
             Hi, I'm <span className="text-accent">Bhavana</span>.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            I study Computer Science at the Indian Institute of Technology Bombay. I like
-            building things that sit at the seam of <em className="text-foreground/90">systems</em>,
-            <em className="text-foreground/90"> machine learning</em>, and the small theory
-            puzzles in between. Originally from Hyderabad, currently in Powai.
+            I'm a Software Engineer based in Luxembourg, with a B.Tech in Computer Science from IIT Bombay.
+            I like building things that sit at the seam of <em className="text-foreground/90">systems</em>,
+            <em className="text-foreground/90"> machine learning</em>, and the small engineering puzzles
+            in between. Originally from Hyderabad, currently in Luxembourg.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#projects"
+              href="#experience"
               className="inline-flex items-center rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-sm font-medium hover:opacity-90 transition"
             >
-              See projects
+              See experience
             </a>
             <a
               href="mailto:pbhavana5454@gmail.com"
@@ -137,15 +138,37 @@ function Index() {
             <h2 className="text-3xl font-serif font-semibold">About</h2>
             <div className="md:col-span-2 space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm a Computer Science undergrad at <span className="text-foreground">IIT Bombay</span>.
-                My coursework has stretched from compilers and computer architecture to ML and
-                logic — and most of what I've enjoyed building lives somewhere in that mix.
+                I'm a Software Engineer based in <span className="text-foreground">Luxembourg</span>,
+                with a B.Tech in Computer Science from <span className="text-foreground">IIT Bombay</span>.
+                My work sits at the intersection of systems, machine learning, and reliable software —
+                and I enjoy the engineering puzzles that come up in between.
               </p>
               <p>
-                Outside class, I spent a year leading the Cybersecurity Club at IITB and now TA
-                for Compilers. When I'm not at a terminal, you'll find me on long Mumbai walks
-                — Marine Drive is a personal favourite.
+                At IIT Bombay, I spent a year leading the Cybersecurity Club and TA'd for courses on
+                Compilers and Computer Networks. When I'm not at a terminal, you'll find me on long
+                walks — Marine Drive in Mumbai still holds a special place.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* EXPERIENCE */}
+        <section id="experience" className="section-pad border-t border-border">
+          <div className="grid md:grid-cols-3 gap-10">
+            <h2 className="text-3xl font-serif font-semibold">Experience</h2>
+            <div className="md:col-span-2 space-y-6">
+              <div className="rounded-2xl border border-border bg-card p-6">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="text-xl font-serif font-semibold">Software Engineer</h3>
+                  <span className="text-sm text-muted-foreground">Present</span>
+                </div>
+                <p className="mt-1 text-sm text-muted-foreground">Luxembourg</p>
+                <p className="mt-4 text-sm">
+                  Building and shipping software in a cross-border engineering environment. Day-to-day
+                  work spans backend systems, tooling, and the kinds of infrastructure problems that
+                  keep products reliable at scale.
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -238,11 +261,11 @@ function Index() {
         <section id="contact" className="section-pad border-t border-border">
           <div className="rounded-3xl bg-primary text-primary-foreground p-10 md:p-14">
             <h2 className="text-3xl md:text-4xl font-serif font-semibold max-w-xl leading-tight">
-              Want to chat about a project, a course, or just say hi?
+              Want to chat about engineering, a project, or just say hi?
             </h2>
             <p className="mt-4 text-primary-foreground/75 max-w-lg">
-              I'm always up for interesting conversations — research, internships, or random
-              CS rabbit holes.
+              I'm always up for interesting conversations — systems, ML, side projects, or
+              random CS rabbit holes.
             </p>
             <div className="mt-8 grid sm:grid-cols-3 gap-4 text-sm">
               <a href="mailto:pbhavana5454@gmail.com" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
@@ -253,16 +276,16 @@ function Index() {
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">Phone</p>
                 <p className="mt-1 font-medium">+91 98492 69459</p>
               </a>
-              <a href="https://www.linkedin.com/in/bhavana-palle" target="_blank" rel="noreferrer" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
+              <a href="https://www.linkedin.com/in/bhavana-reddy-palle-36932b241/" target="_blank" rel="noreferrer" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">LinkedIn</p>
-                <p className="mt-1 font-medium">Bhavana Palle</p>
+                <p className="mt-1 font-medium">Bhavana Reddy Palle</p>
               </a>
             </div>
           </div>
         </section>
 
         <footer className="py-10 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Palle Bhavana · Built with care in Powai.
+          © {new Date().getFullYear()} Palle Bhavana · Built with care in Luxembourg.
         </footer>
       </main>
     </div>
