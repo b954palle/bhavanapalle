@@ -138,14 +138,15 @@ function Index() {
             <h2 className="text-3xl font-serif font-semibold">About</h2>
             <div className="md:col-span-2 space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm a Computer Science undergrad at <span className="text-foreground">IIT Bombay</span>.
-                My coursework has stretched from compilers and computer architecture to ML and
-                logic — and most of what I've enjoyed building lives somewhere in that mix.
+                I'm a Software Engineer based in <span className="text-foreground">Luxembourg</span>,
+                with a B.Tech in Computer Science from <span className="text-foreground">IIT Bombay</span>.
+                My work sits at the intersection of systems, machine learning, and reliable software —
+                and I enjoy the engineering puzzles that come up in between.
               </p>
               <p>
-                Outside class, I spent a year leading the Cybersecurity Club at IITB and now TA
-                for Compilers. When I'm not at a terminal, you'll find me on long Mumbai walks
-                — Marine Drive is a personal favourite.
+                At IIT Bombay, I spent a year leading the Cybersecurity Club and TA'd for courses on
+                Compilers and Computer Networks. When I'm not at a terminal, you'll find me on long
+                walks — Marine Drive in Mumbai still holds a special place.
               </p>
             </div>
           </div>
