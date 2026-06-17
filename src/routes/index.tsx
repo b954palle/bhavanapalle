@@ -14,6 +14,7 @@ export const Route = createFileRoute("/")({
 
 const nav = [
   { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
   { href: "#education", label: "Education" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
