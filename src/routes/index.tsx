@@ -3,10 +3,10 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Palle Bhavana — Computer Science, IIT Bombay" },
-      { name: "description", content: "Personal site of Palle Bhavana, B.Tech Computer Science student at IIT Bombay. Projects in ML, systems, and theory." },
-      { property: "og:title", content: "Palle Bhavana — CSE, IIT Bombay" },
-      { property: "og:description", content: "Projects, teaching, and writing from Palle Bhavana, CSE @ IIT Bombay." },
+      { title: "Palle Bhavana — Software Engineer" },
+      { name: "description", content: "Personal site of Palle Bhavana, Software Engineer in Luxembourg and B.Tech Computer Science graduate from IIT Bombay." },
+      { property: "og:title", content: "Palle Bhavana — Software Engineer" },
+      { property: "og:description", content: "Projects, experience, and writing from Palle Bhavana, Software Engineer in Luxembourg." },
     ],
   }),
   component: Index,
