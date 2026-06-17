@@ -228,7 +228,7 @@ function Index() {
               <div className="rounded-2xl border border-border bg-card p-6">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-xl font-serif font-semibold">Indian Institute of Technology, Bombay</h3>
-                  <span className="text-sm text-muted-foreground">2022 – 2026</span>
+                  <span className="text-sm text-muted-foreground">2022 – 2025</span>
                 </div>
                 <p className="mt-1 text-sm text-muted-foreground">B.Tech, Computer Science & Engineering · Powai, Mumbai</p>
                 <p className="mt-4 text-sm">
@@ -314,14 +314,10 @@ function Index() {
               I'm always up for interesting conversations — systems, ML, side projects, or
               random CS rabbit holes.
             </p>
-            <div className="mt-8 grid sm:grid-cols-3 gap-4 text-sm">
+            <div className="mt-8 grid sm:grid-cols-2 gap-4 text-sm">
               <a href="mailto:pbhavana5454@gmail.com" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">Email</p>
                 <p className="mt-1 font-medium">pbhavana5454@gmail.com</p>
-              </a>
-              <a href="tel:+919849269459" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
-                <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">Phone</p>
-                <p className="mt-1 font-medium">+91 98492 69459</p>
               </a>
               <a href="https://www.linkedin.com/in/bhavana-reddy-palle-36932b241/" target="_blank" rel="noreferrer" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">LinkedIn</p>
