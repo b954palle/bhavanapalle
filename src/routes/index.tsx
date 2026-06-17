@@ -106,22 +106,22 @@ function Index() {
       <main id="top" className="mx-auto max-w-5xl px-6">
         {/* HERO */}
         <section className="section-pad pt-20">
-          <p className="chip mb-6">B.Tech · Computer Science · IIT Bombay</p>
+          <p className="chip mb-6">Software Engineer · Luxembourg · IIT Bombay alum</p>
           <h1 className="text-5xl md:text-7xl font-serif font-semibold leading-[1.02]">
             Hi, I'm <span className="text-accent">Bhavana</span>.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            I study Computer Science at the Indian Institute of Technology Bombay. I like
-            building things that sit at the seam of <em className="text-foreground/90">systems</em>,
-            <em className="text-foreground/90"> machine learning</em>, and the small theory
-            puzzles in between. Originally from Hyderabad, currently in Powai.
+            I'm a Software Engineer based in Luxembourg, with a B.Tech in Computer Science from IIT Bombay.
+            I like building things that sit at the seam of <em className="text-foreground/90">systems</em>,
+            <em className="text-foreground/90"> machine learning</em>, and the small engineering puzzles
+            in between. Originally from Hyderabad, currently in Luxembourg.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#projects"
+              href="#experience"
               className="inline-flex items-center rounded-full bg-primary text-primary-foreground px-5 py-2.5 text-sm font-medium hover:opacity-90 transition"
             >
-              See projects
+              See experience
             </a>
             <a
               href="mailto:pbhavana5454@gmail.com"
