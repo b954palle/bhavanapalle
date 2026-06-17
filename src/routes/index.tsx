@@ -85,6 +85,45 @@ const teaching = [
   { role: "Convener — Cybersecurity Club (CSec)", time: "May 2022 – Apr 2023", who: "IIT Bombay" },
 ];
 
+const experience = [
+  {
+    title: "Software Engineer",
+    org: "Amazon",
+    location: "Luxembourg",
+    time: "Present",
+    bullets: [
+      "Re-architected a seller-selection scheduler's DynamoDB access pattern, replacing a per-type fetch loop with a single bounded query on a new status-partitioned global secondary index (across CDK, DAO, and Lambda layers), improving scheduling efficiency.",
+      "Designed and delivered an end-to-end plugin test framework — containerized Lambda (Docker), CDK deployment stack, IAM permissions, and sync/async invocation tests — and fixed async callback deserialization bugs that improved plugin execution reliability.",
+      "Onboarded and operated a tax-calculation data pipeline, building and versioning data tables through multiple schema migrations with production backfills, and recovering blocked pipeline jobs to restore data delivery.",
+      "Provisioned secure cloud infrastructure as code (Kinesis streams, scoped IAM roles, CloudWatch security alarms) and implemented VAT-inclusive tax validation with supporting integration tests.",
+      "Expanded automated test coverage across services with E2E integration and regression test suites, strengthening release quality and reducing operational alarm noise.",
+    ],
+  },
+  {
+    title: "Software Engineering Intern",
+    org: "Google",
+    location: "Google India",
+    time: "Summer 2024",
+    bullets: [
+      "Worked on Work Experience Temporal Data in Feature Store (Googler Technology & Engineering Support).",
+      "Added capability for writing and reading time-series data in the Feature Store, making reads/writes 3× faster.",
+      "Designed and built an Apache Beam pipeline to efficiently handle large volumes of data in the Feature Store.",
+      "Created benchmarks for the Feature Store to analyze read and write times across different data volumes.",
+    ],
+  },
+  {
+    title: "Software Engineering Intern",
+    org: "Google Cloud",
+    location: "Google India",
+    time: "Summer 2023",
+    bullets: [
+      "Built a Helm chart repository for the GCP Provider for the Secrets Store Container Storage Interface Driver.",
+      "Automated installation so the Secrets Store CSI driver is installed as a dependency and its audience value is set automatically for the provider to use the token.",
+      "Removed security bugs in the GCP Provider as part of an extended project.",
+    ],
+  },
+];
+
 function Index() {
   return (
     <div className="min-h-screen">
