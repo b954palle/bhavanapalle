@@ -3,10 +3,10 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Palle Bhavana — Software Engineer" },
-      { name: "description", content: "Personal site of Palle Bhavana, Software Engineer in Luxembourg and B.Tech Computer Science graduate from IIT Bombay." },
-      { property: "og:title", content: "Palle Bhavana — Software Engineer" },
-      { property: "og:description", content: "Projects, experience, and writing from Palle Bhavana, Software Engineer in Luxembourg." },
+      { title: "Palle Bhavana — Software Engineer at Amazon" },
+      { name: "description", content: "Personal site of Palle Bhavana, Software Engineer at Amazon in Luxembourg and B.Tech Computer Science graduate from IIT Bombay." },
+      { property: "og:title", content: "Palle Bhavana — Software Engineer at Amazon" },
+      { property: "og:description", content: "Projects, experience, and writing from Palle Bhavana, Software Engineer at Amazon in Luxembourg." },
     ],
   }),
   component: Index,
@@ -85,6 +85,45 @@ const teaching = [
   { role: "Convener — Cybersecurity Club (CSec)", time: "May 2022 – Apr 2023", who: "IIT Bombay" },
 ];
 
+const experience = [
+  {
+    title: "Software Engineer",
+    org: "Amazon",
+    location: "Luxembourg",
+    time: "Present",
+    bullets: [
+      "Re-architected a seller-selection scheduler's DynamoDB access pattern, replacing a per-type fetch loop with a single bounded query on a new status-partitioned global secondary index (across CDK, DAO, and Lambda layers), improving scheduling efficiency.",
+      "Designed and delivered an end-to-end plugin test framework — containerized Lambda (Docker), CDK deployment stack, IAM permissions, and sync/async invocation tests — and fixed async callback deserialization bugs that improved plugin execution reliability.",
+      "Onboarded and operated a tax-calculation data pipeline, building and versioning data tables through multiple schema migrations with production backfills, and recovering blocked pipeline jobs to restore data delivery.",
+      "Provisioned secure cloud infrastructure as code (Kinesis streams, scoped IAM roles, CloudWatch security alarms) and implemented VAT-inclusive tax validation with supporting integration tests.",
+      "Expanded automated test coverage across services with E2E integration and regression test suites, strengthening release quality and reducing operational alarm noise.",
+    ],
+  },
+  {
+    title: "Software Engineering Intern",
+    org: "Google",
+    location: "Google India",
+    time: "Summer 2024",
+    bullets: [
+      "Worked on Work Experience Temporal Data in Feature Store (Googler Technology & Engineering Support).",
+      "Added capability for writing and reading time-series data in the Feature Store, making reads/writes 3× faster.",
+      "Designed and built an Apache Beam pipeline to efficiently handle large volumes of data in the Feature Store.",
+      "Created benchmarks for the Feature Store to analyze read and write times across different data volumes.",
+    ],
+  },
+  {
+    title: "Software Engineering Intern",
+    org: "Google Cloud",
+    location: "Google India",
+    time: "Summer 2023",
+    bullets: [
+      "Built a Helm chart repository for the GCP Provider for the Secrets Store Container Storage Interface Driver.",
+      "Automated installation so the Secrets Store CSI driver is installed as a dependency and its audience value is set automatically for the provider to use the token.",
+      "Removed security bugs in the GCP Provider as part of an extended project.",
+    ],
+  },
+];
+
 function Index() {
   return (
     <div className="min-h-screen">
@@ -106,12 +145,12 @@ function Index() {
       <main id="top" className="mx-auto max-w-5xl px-6">
         {/* HERO */}
         <section className="section-pad pt-20">
-          <p className="chip mb-6">Software Engineer · Luxembourg · IIT Bombay alum</p>
+          <p className="chip mb-6">Software Engineer at Amazon · Luxembourg · IIT Bombay alum</p>
           <h1 className="text-5xl md:text-7xl font-serif font-semibold leading-[1.02]">
             Hi, I'm <span className="text-accent">Bhavana</span>.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            I'm a Software Engineer based in Luxembourg, with a B.Tech in Computer Science from IIT Bombay.
+            I'm a Software Engineer at Amazon in Luxembourg, with a B.Tech in Computer Science from IIT Bombay.
             I like building things that sit at the seam of <em className="text-foreground/90">systems</em>,
             <em className="text-foreground/90"> machine learning</em>, and the small engineering puzzles
             in between. Originally from Hyderabad, currently in Luxembourg.
@@ -138,15 +177,17 @@ function Index() {
             <h2 className="text-3xl font-serif font-semibold">About</h2>
             <div className="md:col-span-2 space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm a Software Engineer based in <span className="text-foreground">Luxembourg</span>,
-                with a B.Tech in Computer Science from <span className="text-foreground">IIT Bombay</span>.
-                My work sits at the intersection of systems, machine learning, and reliable software —
-                and I enjoy the engineering puzzles that come up in between.
+                I'm a Software Engineer at <span className="text-foreground">Amazon</span> in{" "}
+                <span className="text-foreground">Luxembourg</span>, with a B.Tech in Computer Science from{" "}
+                <span className="text-foreground">IIT Bombay</span>. My work sits at the intersection of
+                systems, machine learning, and reliable software — and I enjoy the engineering puzzles that
+                come up in between.
               </p>
               <p>
-                At IIT Bombay, I spent a year leading the Cybersecurity Club and TA'd for courses on
-                Compilers and Computer Networks. When I'm not at a terminal, you'll find me on long
-                walks — Marine Drive in Mumbai still holds a special place.
+                Previously I interned at Google (2023 and 2024), working on Feature Store temporal data and
+                Cloud security tooling. At IIT Bombay, I spent a year leading the Cybersecurity Club and TA'd
+                for courses on Compilers and Computer Networks. When I'm not at a terminal, you'll find me on
+                long walks — Marine Drive in Mumbai still holds a special place.
               </p>
             </div>
           </div>
@@ -157,18 +198,24 @@ function Index() {
           <div className="grid md:grid-cols-3 gap-10">
             <h2 className="text-3xl font-serif font-semibold">Experience</h2>
             <div className="md:col-span-2 space-y-6">
-              <div className="rounded-2xl border border-border bg-card p-6">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 className="text-xl font-serif font-semibold">Software Engineer</h3>
-                  <span className="text-sm text-muted-foreground">Present</span>
+              {experience.map((e) => (
+                <div key={`${e.org}-${e.time}`} className="rounded-2xl border border-border bg-card p-6">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="text-xl font-serif font-semibold">
+                      {e.title} <span className="text-muted-foreground font-normal">· {e.org}</span>
+                    </h3>
+                    <span className="text-sm text-muted-foreground">{e.time}</span>
+                  </div>
+                  <p className="mt-1 text-sm text-muted-foreground">{e.location}</p>
+                  <ul className="mt-4 space-y-2 text-sm list-disc pl-4 marker:text-accent">
+                    {e.bullets.map((b, i) => (
+                      <li key={i} className="leading-relaxed pl-1">
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <p className="mt-1 text-sm text-muted-foreground">Luxembourg</p>
-                <p className="mt-4 text-sm">
-                  Building and shipping software in a cross-border engineering environment. Day-to-day
-                  work spans backend systems, tooling, and the kinds of infrastructure problems that
-                  keep products reliable at scale.
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </section>
