@@ -152,6 +152,27 @@ function Index() {
           </div>
         </section>
 
+        {/* EXPERIENCE */}
+        <section id="experience" className="section-pad border-t border-border">
+          <div className="grid md:grid-cols-3 gap-10">
+            <h2 className="text-3xl font-serif font-semibold">Experience</h2>
+            <div className="md:col-span-2 space-y-6">
+              <div className="rounded-2xl border border-border bg-card p-6">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="text-xl font-serif font-semibold">Software Engineer</h3>
+                  <span className="text-sm text-muted-foreground">Present</span>
+                </div>
+                <p className="mt-1 text-sm text-muted-foreground">Luxembourg</p>
+                <p className="mt-4 text-sm">
+                  Building and shipping software in a cross-border engineering environment. Day-to-day
+                  work spans backend systems, tooling, and the kinds of infrastructure problems that
+                  keep products reliable at scale.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* EDUCATION */}
         <section id="education" className="section-pad border-t border-border">
           <div className="grid md:grid-cols-3 gap-10">
