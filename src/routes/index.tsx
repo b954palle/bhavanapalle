@@ -261,11 +261,11 @@ function Index() {
         <section id="contact" className="section-pad border-t border-border">
           <div className="rounded-3xl bg-primary text-primary-foreground p-10 md:p-14">
             <h2 className="text-3xl md:text-4xl font-serif font-semibold max-w-xl leading-tight">
-              Want to chat about a project, a course, or just say hi?
+              Want to chat about engineering, a project, or just say hi?
             </h2>
             <p className="mt-4 text-primary-foreground/75 max-w-lg">
-              I'm always up for interesting conversations — research, internships, or random
-              CS rabbit holes.
+              I'm always up for interesting conversations — systems, ML, side projects, or
+              random CS rabbit holes.
             </p>
             <div className="mt-8 grid sm:grid-cols-3 gap-4 text-sm">
               <a href="mailto:pbhavana5454@gmail.com" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
@@ -276,16 +276,16 @@ function Index() {
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">Phone</p>
                 <p className="mt-1 font-medium">+91 98492 69459</p>
               </a>
-              <a href="https://www.linkedin.com/in/bhavana-palle" target="_blank" rel="noreferrer" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
+              <a href="https://www.linkedin.com/in/bhavana-reddy-palle-36932b241/" target="_blank" rel="noreferrer" className="rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/15 transition px-5 py-4">
                 <p className="text-primary-foreground/60 text-xs uppercase tracking-widest">LinkedIn</p>
-                <p className="mt-1 font-medium">Bhavana Palle</p>
+                <p className="mt-1 font-medium">Bhavana Reddy Palle</p>
               </a>
             </div>
           </div>
         </section>
 
         <footer className="py-10 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Palle Bhavana · Built with care in Powai.
+          © {new Date().getFullYear()} Palle Bhavana · Built with care in Luxembourg.
         </footer>
       </main>
     </div>
