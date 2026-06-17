@@ -228,7 +228,7 @@ function Index() {
               <div className="rounded-2xl border border-border bg-card p-6">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-xl font-serif font-semibold">Indian Institute of Technology, Bombay</h3>
-                  <span className="text-sm text-muted-foreground">2022 – 2025</span>
+                  <span className="text-sm text-muted-foreground">2021 – 2025</span>
                 </div>
                 <p className="mt-1 text-sm text-muted-foreground">B.Tech, Computer Science & Engineering · Powai, Mumbai</p>
                 <p className="mt-4 text-sm">
