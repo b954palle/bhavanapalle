@@ -80,7 +80,7 @@ const skills = [
 ];
 
 const teaching = [
-  { role: "Teaching Assistant — Compilers", time: "Jan 2025 – Present", who: "CS 327M, IIT Bombay" },
+  { role: "Teaching Assistant — Compilers", time: "Jan 2025 – May 2025", who: "CS 327M, IIT Bombay" },
   { role: "Teaching Assistant — Computer Networks", time: "Aug 2024 – Dec 2024", who: "IIT Bombay" },
   { role: "Convener — Cybersecurity Club (CSec)", time: "May 2022 – Apr 2023", who: "IIT Bombay" },
 ];
